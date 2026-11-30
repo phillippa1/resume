@@ -14,4 +14,4 @@ I used Overleaf to compile my resume and then downloaded it from Overleaf.
 
 ## Download
 
-You can view or download my resume here: [Phillippa_Hamilton__.pdf](https://github.com/user-attachments/files/21796735/Phillippa_Hamilton__.pdf)
+You can download my resume here: [Phillippa_Hamilton__.pdf](https://github.com/user-attachments/files/21796735/Phillippa_Hamilton__.pdf)
